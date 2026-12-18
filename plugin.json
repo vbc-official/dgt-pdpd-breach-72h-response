@@ -1,0 +1,17 @@
+{
+  "name": "dgt-pdpd-breach-72h-response",
+  "displayName": "Quy trình ứng cứu sự cố lộ lọt dữ liệu cá nhân và thông báo 72h cho A05",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dgt-pdpd-breach-72h-response",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Quy trình ứng cứu sự cố lộ lọt dữ liệu cá nhân và thông báo 72h cho A05 - Xây dựng kịch bản ứng cứu sự cố an ninh mạng gây lộ lọt dữ liệu cá nhân | AI Skill Luật Số & Dữ liệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill dgt-pdpd-breach-72h-response cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho dgt-pdpd-breach-72h-response"
+  ]
+}
